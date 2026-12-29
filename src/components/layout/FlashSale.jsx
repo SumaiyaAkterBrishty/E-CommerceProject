@@ -1,7 +1,8 @@
+
 import Image from "../../Image";
 import FourHalfStar from '../../assets/Four-Half-Star.png'
 import FourStar from '../../assets/Four-Star.png'
-import FiveStar from '../../assets/Five-Star.png'
+import FiveStar from "../../assets/Five-star.png"
 import FillEye from '../../assets/Fill-Eye.png'
 import FillHeart from '../../assets/Fill-Heart.png'
 import card1 from '../../assets/card1.png'
@@ -10,6 +11,7 @@ import card3 from '../../assets/card3.png'
 import card4 from '../../assets/card4.png'
 import { FaArrowLeftLong, FaArrowRightLong } from "react-icons/fa6";
 import { useState } from "react";
+
 
 const FlashSale = () => {
 

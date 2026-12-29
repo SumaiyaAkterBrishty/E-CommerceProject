@@ -1,5 +1,5 @@
 import Image from '../../Image'
-import Speaker from '../../assets/speaker.png'
+import Speaker from "../../assets/Speaker.png"
 
 const MusicExperience = () => {
   return (
